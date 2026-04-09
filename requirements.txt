@@ -1,0 +1,29 @@
+# Q-SEGO — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core scientific stack
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Graph modelling
+networkx>=3.2
+
+# Quantum computing
+qiskit>=1.0.0
+qiskit-aer>=0.13.0
+
+# Visualisation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Web app (optional — for Django/Flask deployment)
+# flask>=3.0.0
+# django>=5.0
+# fastapi>=0.110.0
+# uvicorn>=0.29.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0.1

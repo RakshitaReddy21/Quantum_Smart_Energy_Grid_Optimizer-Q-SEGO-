@@ -1,0 +1,55 @@
+{
+  "timestamp": "20260408_175409",
+  "scenario_demand": 650.0,
+  "data_stats": {
+    "rows": 8760,
+    "demand_mean_mw": 438.59,
+    "demand_max_mw": 650.0,
+    "demand_min_mw": 134.86,
+    "solar_mean_mw": 32.42,
+    "wind_mean_mw": 40.14,
+    "avg_loss_mw": 13.16,
+    "renewable_share": 16.06
+  },
+  "classical": {
+    "method": "Classical (Capacity-Proportional)",
+    "converged": true,
+    "iterations": 1,
+    "solve_time_s": 0.0027,
+    "total_demand_mw": 650.0,
+    "pre_loss_mw": 28.89,
+    "post_loss_mw": 27.4,
+    "loss_reduction_pct": 5.16,
+    "pre_overload_nodes": 4,
+    "post_overload_nodes": 0,
+    "pre_cost_usd": 144880.5,
+    "post_cost_usd": 41580.0,
+    "cost_saving_usd": 103300.5,
+    "quantum_decision_vector": null
+  },
+  "quantum_inspired": {
+    "method": "Quantum-Inspired (Qiskit QAOA-style)",
+    "converged": true,
+    "iterations": 2,
+    "solve_time_s": 0.0104,
+    "total_demand_mw": 650.0,
+    "pre_loss_mw": 28.89,
+    "post_loss_mw": 27.4,
+    "loss_reduction_pct": 5.16,
+    "pre_overload_nodes": 4,
+    "post_overload_nodes": 0,
+    "pre_cost_usd": 144880.5,
+    "post_cost_usd": 41580.0,
+    "cost_saving_usd": 103300.5,
+    "quantum_decision_vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
